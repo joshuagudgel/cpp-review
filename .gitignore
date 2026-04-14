@@ -1,0 +1,98 @@
+# Build directories
+build/
+bin/
+lib/
+out/
+dist/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+compile_commands.json
+.cmake/
+
+# Ninja build files
+.ninja_deps
+.ninja_log
+build.ninja
+
+# Executable files
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+
+# Object files
+*.o
+*.obj
+*.a
+*.lib
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# VS Code workspace settings (keep .devcontainer/ but ignore workspace-specific settings)
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+.vscode/c_cpp_properties.json
+*.code-workspace
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Package managers
+conan.lock
+vcpkg_installed/
+
+# Testing
+Testing/
+CTestCostData.txt
+
+# Static analysis
+*.sarif
+
+# Profiling
+*.prof
+gmon.out
+
+# Coverage
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Memory debugging
+*.memcheck
+valgrind-*.log
+
+# Documentation build
+docs/_build/

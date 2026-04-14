@@ -1,0 +1,27 @@
+{
+    "name": "C++ Clang Dev",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "containerEnv": {
+        "CC": "clang",
+        "CXX": "clang++"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools-extension-pack",
+                "llvm-vs-code-extensions.vscode-clangd",
+                "twxs.cmake",
+                "vadimcn.vscode-lldb" // Better debugger for Clang
+            ],
+            "settings": {
+                // Disable MS IntelliSense to let clangd take over
+                "C_Cpp.intelliSenseEngine": "disabled",
+                "cmake.configureOnOpen": true,
+                "cmake.generator": "Ninja"
+            }
+        }
+    },
+    "remoteUser": "root"
+}
