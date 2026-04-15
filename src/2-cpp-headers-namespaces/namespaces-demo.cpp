@@ -23,12 +23,6 @@ int main() {
     // Demonstrate text namespace
     cout << "Formatted number: " 
          << lc::text::format_number(3.14159) << endl;
-    
-    std::cout << "\nKey Takeaways:\n";
-    std::cout << "   • Header/Source Separation: Resource class split across .h and .cpp files\n";
-    std::cout << "   • Namespace Organization: Functions properly organized in nested namespaces\n";
-    std::cout << "   • CMake Library Creation: Shows how to build and link against custom libraries\n";
-    std::cout << "   • Include Management: Proper #pragma once and include ordering\n";
 
     return 0;
 }
