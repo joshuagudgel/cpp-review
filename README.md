@@ -21,8 +21,8 @@ Once the container is running:
 3. The extension will automatically run the configuration step.
 
 ### 3. Build and Run
-* **To Build:** Press `F7` or click **Build** in the status bar.
-* **To Run:** Press `Shift+F5` or click the **Play** icon in the status bar.
+* **To Build:** cmake -S . -B build -G ninja
+* **To Run:** cmake --build build -> ./build/bin/{executable}
 * **To Debug:** Press `F5` to start a debugging session with GDB.
 
 ## Manual Command Line Build
@@ -52,7 +52,7 @@ When CMake runs, it reads the `CMakeLists.txt` files.
 ### Step 3: Compiling and Running
 1.  **Build:** Behind the scenes, `ninja` (the build tool installed in your Dockerfile) coordinates the compilation. It only recompiles files that have changed, which is essential for scaling to large systems.
 2.  **Output:** The binary is placed in `build/bin/`.
-3.  **Run:** The VS Code "Play" button simply executes that binary and pipes the output "Hello, World! Remote environment is active." to your integrated terminal.
+3.  **Run:** Run the executable after compiling with cmake --build build.
 
 ### Step 4: Debugging (Optional but Recommended)
 Because the `devcontainer.json` includes the C++ Extension Pack, you can set a breakpoint by clicking to the left of the line numbers in `hello-world.cpp`. Pressing `F5` will launch the debugger, allowing you to inspect variables and step through code directly within the container.
